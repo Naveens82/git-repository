@@ -1,1 +1,2 @@
-ADDED THE TEXT IN 3.txt
+NOE WE ARE MERGING THE BRANCHES
+same file with merging of branches
